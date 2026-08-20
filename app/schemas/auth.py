@@ -20,6 +20,11 @@ class UserResponse(UserBase):
         from_attributes = True
 
 
+class Login(BaseModel):
+    username: str
+    password: str
+
+
 class Token(BaseModel):
     access_token: str
     token_type: str
